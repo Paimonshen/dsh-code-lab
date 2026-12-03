@@ -1,0 +1,7 @@
+# dsh-code-lab bundle patch
+#
+# 单包单插件，无配置项。安装时由 dsh plugin add（或插件管理器）把本包
+# 加入 profile 的 bundle 列表，启动时合并本补丁。
+- insert:
+    - id: code-lab
+      name: 'dsh-code-lab'

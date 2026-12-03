@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Code lab">
+  <rect x="4" y="7" width="56" height="50" rx="10" fill="#161b22"/>
+  <rect x="4" y="7" width="56" height="50" rx="10" fill="none" stroke="#30363d" stroke-width="2"/>
+  <circle cx="15" cy="18" r="2.6" fill="#e5484d"/>
+  <circle cx="24" cy="18" r="2.6" fill="#f5a524"/>
+  <circle cx="33" cy="18" r="2.6" fill="#3fb27f"/>
+  <path d="M23 31 L15 39 L23 47" fill="none" stroke="#7aa2f7" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 31 L49 39 L41 47" fill="none" stroke="#7aa2f7" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35.5 28 L28.5 50" fill="none" stroke="#3fb27f" stroke-width="4"
+        stroke-linecap="round"/>
+</svg>

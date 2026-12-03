@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "代码实验室",
+    "description": "在悬浮面板里运行 Python、JavaScript、TypeScript 与 PowerShell，评判课程关卡，记录笔记与代码片段，并把代码发进对话由主模型分析。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "dsh-code-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Code lab for DeepSeek Harness: run Python / JavaScript / TypeScript / PowerShell in a floating panel, grade course lessons, keep notes and snippets, and hand code to the conversation for the main model to answer.",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "code-runner",
+    "learning",
+    "playground"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.1.5-rc.1"
+  },
+  "license": "MIT",
+  "author": "Paimonshen",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Paimonshen/dsh-code-lab.git"
+  },
+  "homepage": "https://github.com/Paimonshen/dsh-code-lab#readme",
+  "bugs": {
+    "url": "https://github.com/Paimonshen/dsh-code-lab/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
